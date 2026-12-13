@@ -26,6 +26,7 @@ around it:
 |---|---|---|
 | **[grite](https://github.com/tokenshore/grite)** | The issue tracker that lives in your repo. Issues are an append-only log in `refs/grite` that merges without conflicts, with locks and dependencies, so agents and humans can share work with plain `git push`. | `brew install neul-labs/tap/grite` |
 | **[brat](https://github.com/tokenshore/brat)** | Run coding agents in parallel on one repo: Claude Code, Codex, Aider, OpenCode and more, with crash-safe state on grite and a merge queue that lands their work. | `cargo install brat` |
+| **[stkd](https://github.com/tokenshore/stkd)** | Stacked diffs for GitHub and GitLab: split a big change into small, dependent PRs that rebase automatically as earlier ones change or merge. | `cargo install stkd-cli` |
 | **[ringlet](https://github.com/tokenshore/ringlet)** | One CLI for all your coding agents: isolated profiles, credentials and providers per agent, with usage and cost tracking. | `cargo install ringlet` |
 | **[agentvfs](https://github.com/tokenshore/agentvfs)** | Give agents a workspace you can fork, checkpoint and roll back, mounted as real directories so every tool still works. | `cargo install agentvfs` |
 | **[mpl](https://github.com/tokenshore/mpl)** | Put contracts on agent and MCP traffic: learn typed schemas from live calls, enforce them, score quality, and keep a hash-chained audit trail. | `cargo install mplx` |
@@ -36,11 +37,11 @@ All MIT-licensed, written in Rust (zviz in Zig).
 ### How they fit together
 
 ```
- plan & coordinate     run agents          recover            check           contain
- ─────────────────     ──────────────      ─────────────      ────────────    ──────────────
- grite                 brat · ringlet      agentvfs           mpl             zviz
- work in your repo     parallel, any       fork, checkpoint,  contracts on    untrusted code,
-                       engine              roll back          every call      denied syscalls
+ plan & coordinate   run agents       recover           check          land              contain
+ ─────────────────   ──────────────   ───────────────   ────────────   ───────────────   ──────────────
+ grite               brat · ringlet   agentvfs          mpl            stkd              zviz
+ work in your repo   parallel, any    fork, checkpoint, contracts on   small stacked     untrusted code,
+                     engine           roll back         every call     PRs               denied syscalls
 ```
 
 ### The factory
