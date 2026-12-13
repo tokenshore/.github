@@ -1,0 +1,60 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tokenshore/.github/main/profile/assets/wordmark-dark.png">
+    <img src="https://raw.githubusercontent.com/tokenshore/.github/main/profile/assets/wordmark-light.png" alt="tokenshore" width="440">
+  </picture>
+</p>
+
+<p align="center"><b>Turn tokens into software you can ship.</b><br>
+Open tools for building software with AI agents, each useful on its own, and a software factory that runs them together.</p>
+
+---
+
+Coding agents made the diff cheap. Shipping software still needs everything
+around it:
+- work that more than one agent can coordinate on,
+- workspaces you can roll back,
+- traffic you can check,
+- untrusted code you can contain,
+- a record of why every line exists.
+
+**tokenshore** builds those pieces as small, sharp tools. Use any one on its own.
+
+### What we build
+
+| tool | what it does | install |
+|---|---|---|
+| **[grite](https://github.com/tokenshore/grite)** | The issue tracker that lives in your repo. Issues are an append-only log in `refs/grite` that merges without conflicts, with locks and dependencies, so agents and humans can share work with plain `git push`. | `brew install neul-labs/tap/grite` |
+| **[brat](https://github.com/tokenshore/brat)** | Run coding agents in parallel on one repo: Claude Code, Codex, Aider, OpenCode and more, with crash-safe state on grite and a merge queue that lands their work. | `cargo install brat` |
+| **[ringlet](https://github.com/tokenshore/ringlet)** | One CLI for all your coding agents: isolated profiles, credentials and providers per agent, with usage and cost tracking. | `cargo install ringlet` |
+| **[agentvfs](https://github.com/tokenshore/agentvfs)** | Give agents a workspace you can fork, checkpoint and roll back, mounted as real directories so every tool still works. | `cargo install agentvfs` |
+| **[mpl](https://github.com/tokenshore/mpl)** | Put contracts on agent and MCP traffic: learn typed schemas from live calls, enforce them, score quality, and keep a hash-chained audit trail. | `cargo install mplx` |
+| **[zviz](https://github.com/tokenshore/zviz)** | Container isolation for code you can't trust but have to run. An OCI runtime that blocks dangerous syscalls instead of emulating them, using seccomp, Landlock and no capabilities. | [build from source](https://github.com/tokenshore/zviz#readme) |
+
+All MIT-licensed. Single binaries in Rust (zviz in Zig).
+
+### How they fit together
+
+```
+ plan & coordinate     run agents          recover            check           contain
+ ─────────────────     ──────────────      ─────────────      ────────────    ──────────────
+ grite                 brat · ringlet      agentvfs           mpl             zviz
+ work in your repo     parallel, any       fork, checkpoint,  contracts on    untrusted code,
+                       engine              roll back          every call      denied syscalls
+```
+
+### The factory
+
+**tokenshore**, the software factory, is in private development. You shape
+a pitch and bet a token budget. Twenty agent personas take it from problem to
+production through a chain of gates that cannot be skipped silently:
+- survey and characterise the code,
+- design and split the work,
+- build in parallel,
+- review, QA, security, ops and docs on the same commit,
+- release after one human approval.
+
+Every step is recorded in one hash-chained log, and the engine underneath
+(Claude Code, Codex or others) is swappable.
+
+<sub>Each tool stands on its own. None of them requires the factory.</sub>
