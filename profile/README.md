@@ -31,7 +31,7 @@ around it:
 | **[mpl](https://github.com/tokenshore/mpl)** | Put contracts on agent and MCP traffic: learn typed schemas from live calls, enforce them, score quality, and keep a hash-chained audit trail. | `cargo install mplx` |
 | **[zviz](https://github.com/tokenshore/zviz)** | Container isolation for code you can't trust but have to run. An OCI runtime that blocks dangerous syscalls instead of emulating them, using seccomp, Landlock and no capabilities. | [build from source](https://github.com/tokenshore/zviz#readme) |
 
-All MIT-licensed. Single binaries in Rust (zviz in Zig).
+All MIT-licensed, written in Rust (zviz in Zig).
 
 ### How they fit together
 
