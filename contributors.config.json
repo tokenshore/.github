@@ -1,0 +1,19 @@
+{
+  "org": "tokenshore",
+  "owners": [
+    "dipankar"
+  ],
+  "exclude": [
+    "claude"
+  ],
+  "exclude_repos": [],
+  "since": {
+    "dial-coder": "2025-12-11"
+  },
+  "since_reasons": {
+    "dial-coder": "Carries upstream gemini-cli and qwen-code history. Count only work from the first tokenshore commit (2025-12-11) onwards; the repository was created on 2025-11-29."
+  },
+  "board_url": "https://github.com/orgs/tokenshore/projects/1",
+  "discussions_url": "https://github.com/orgs/tokenshore/discussions",
+  "max": 100
+}

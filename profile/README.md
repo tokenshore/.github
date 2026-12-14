@@ -59,3 +59,8 @@ Every step is recorded in one hash-chained log, and the engine underneath
 (Claude Code, Codex or others) is swappable.
 
 <sub>Each tool stands on its own. None of them requires the factory.</sub>
+
+## Contributors
+
+<!-- contributors:start -->
+<!-- contributors:end -->
