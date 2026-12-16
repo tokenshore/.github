@@ -66,10 +66,13 @@ Every step is recorded in one hash-chained log, and the engine underneath
 
 <p align="left">
 <a href="https://github.com/jhult"><img src="https://github.com/jhult.png?size=96" width="48" height="48" alt="jhult" title="jhult"></a>
+<a href="https://github.com/iannini25"><img src="https://github.com/iannini25.png?size=96" width="48" height="48" alt="iannini25" title="iannini25"></a>
 <a href="https://github.com/lukedale7776-web"><img src="https://github.com/lukedale7776-web.png?size=96" width="48" height="48" alt="lukedale7776-web" title="lukedale7776-web"></a>
 <a href="https://github.com/plathrop"><img src="https://github.com/plathrop.png?size=96" width="48" height="48" alt="plathrop" title="plathrop"></a>
 <a href="https://github.com/dwlf"><img src="https://github.com/dwlf.png?size=96" width="48" height="48" alt="dwlf" title="dwlf"></a>
 <a href="https://github.com/freedomlovesfrank"><img src="https://github.com/freedomlovesfrank.png?size=96" width="48" height="48" alt="freedomlovesfrank" title="freedomlovesfrank"></a>
+<a href="https://github.com/hyunki-bridge"><img src="https://github.com/hyunki-bridge.png?size=96" width="48" height="48" alt="hyunki-bridge" title="hyunki-bridge"></a>
+<a href="https://github.com/personalautomation"><img src="https://github.com/personalautomation.png?size=96" width="48" height="48" alt="personalautomation" title="personalautomation"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/orgs/tokenshore/projects/1) or say hello in [Discussions](https://github.com/orgs/tokenshore/discussions).
