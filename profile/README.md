@@ -75,6 +75,7 @@ Every step is recorded in one hash-chained log, and the engine underneath
 <a href="https://github.com/freedomlovesfrank"><img src="https://github.com/freedomlovesfrank.png?size=96" width="48" height="48" alt="freedomlovesfrank" title="freedomlovesfrank"></a>
 <a href="https://github.com/hyunki-bridge"><img src="https://github.com/hyunki-bridge.png?size=96" width="48" height="48" alt="hyunki-bridge" title="hyunki-bridge"></a>
 <a href="https://github.com/personalautomation"><img src="https://github.com/personalautomation.png?size=96" width="48" height="48" alt="personalautomation" title="personalautomation"></a>
+<a href="https://github.com/danielpanda19960118"><img src="https://github.com/danielpanda19960118.png?size=96" width="48" height="48" alt="danielpanda19960118" title="danielpanda19960118"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/orgs/tokenshore/projects/1) or say hello in [Discussions](https://github.com/orgs/tokenshore/discussions).
