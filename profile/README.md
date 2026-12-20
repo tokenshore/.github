@@ -70,6 +70,8 @@ Every step is recorded in one hash-chained log, and the engine underneath
 <a href="https://github.com/lukedale7776-web"><img src="https://github.com/lukedale7776-web.png?size=96" width="48" height="48" alt="lukedale7776-web" title="lukedale7776-web"></a>
 <a href="https://github.com/redwing509"><img src="https://github.com/redwing509.png?size=96" width="48" height="48" alt="redwing509" title="redwing509"></a>
 <a href="https://github.com/yehia-official"><img src="https://github.com/yehia-official.png?size=96" width="48" height="48" alt="yehia-official" title="yehia-official"></a>
+<a href="https://github.com/Song-d-s"><img src="https://github.com/Song-d-s.png?size=96" width="48" height="48" alt="Song-d-s" title="Song-d-s"></a>
+<a href="https://github.com/lutchh"><img src="https://github.com/lutchh.png?size=96" width="48" height="48" alt="lutchh" title="lutchh"></a>
 <a href="https://github.com/plathrop"><img src="https://github.com/plathrop.png?size=96" width="48" height="48" alt="plathrop" title="plathrop"></a>
 <a href="https://github.com/dwlf"><img src="https://github.com/dwlf.png?size=96" width="48" height="48" alt="dwlf" title="dwlf"></a>
 <a href="https://github.com/freedomlovesfrank"><img src="https://github.com/freedomlovesfrank.png?size=96" width="48" height="48" alt="freedomlovesfrank" title="freedomlovesfrank"></a>
