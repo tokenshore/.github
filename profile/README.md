@@ -62,6 +62,8 @@ Every step is recorded in one hash-chained log, and the engine underneath
 
 ## Contributors
 
+Shipped a merged PR here? Add yourself to the [talent hub](https://github.com/tokenshore/talent) so clients and employers can find your work.
+
 <!-- contributors:start -->
 
 <p align="left">
