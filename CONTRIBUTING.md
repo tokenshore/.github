@@ -14,11 +14,16 @@ All open work is on the [tokenshore roadmap board](https://github.com/orgs/token
 
 Look for these labels:
 
-- `good first issue`: small, well-defined, good for a first contribution.
-- `help wanted`: maintainers would welcome a contribution.
-- `agent-ready`: scoped with file pointers and acceptance criteria, so it is suitable for a coding agent (and for people who like a clear brief).
+| label | meaning |
+|---|---|
+| `good first issue` | Small, well-defined, good for a first contribution. |
+| `help wanted` | Maintainers would welcome a contribution. |
+| `agent-ready` | Scoped with file pointers and acceptance criteria, so it is suitable for a coding agent (and for people who like a clear brief). |
+| `integration` | Connects a project to another of our projects or to an outside tool. A good second issue once you know one codebase. |
 
 Issues without `help wanted` usually need a maintainer decision or access to release credentials. You're welcome to comment on them, but please don't start a PR without checking first.
+
+Quick links: [all good first issues](https://github.com/search?q=org%3Atokenshore+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues) · [help wanted](https://github.com/search?q=org%3Atokenshore+is%3Aissue+is%3Aopen+label%3A%22help+wanted%22&type=issues) · [agent-ready](https://github.com/search?q=org%3Atokenshore+is%3Aissue+is%3Aopen+label%3Aagent-ready&type=issues) · [integration](https://github.com/search?q=org%3Atokenshore+is%3Aissue+is%3Aopen+label%3Aintegration&type=issues). Not sure which project to start with? [Pick a track](https://github.com/tokenshore) on the organisation page.
 
 ## Claiming an issue
 
@@ -33,6 +38,12 @@ Comment on the issue to say you're working on it, so two people don't do the sam
 5. Open a pull request that links the issue (`Fixes #42`) and says how you tested it. CI must pass before merge.
 
 Commit messages should say what changed and why in plain English. If you used a coding agent, that's fine: you're responsible for understanding and standing behind every line in the PR.
+
+## Credit
+
+- **Contributor wall.** People whose work has landed in our public repositories appear on the contributor wall on the [tokenshore profile](https://github.com/tokenshore). It is refreshed every Monday.
+- **Talent hub.** Once a pull request of yours is merged in a public tokenshore repository, you can add a page to [tokenshore/talent](https://github.com/tokenshore/talent) that links your merged work. See [how to join](https://github.com/tokenshore/talent/blob/main/JOINING.md).
+- **Making it count.** [Standing out as a contributor](STANDING-OUT.md) has tips on making your work easy to find, on CVs and on writing about what you built.
 
 ## Design questions and ideas
 

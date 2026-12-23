@@ -60,6 +60,27 @@ Every step is recorded in one hash-chained log, and the engine underneath
 
 <sub>Each tool stands on its own. None of them requires the factory.</sub>
 
+### Pick a track
+
+New here? Pick the kind of work you enjoy. Each link is a search of open `good first issue` issues:
+
+- **No code: docs, examples and listings.** [Docs and listing issues](https://github.com/search?q=org%3Atokenshore+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+label%3Adocumentation%2Cdocs%2Clisting&type=issues) across every project, including the awesome lists.
+- **Rust.** [grite, brat, stkd, ringlet, agentvfs and mpl](https://github.com/search?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+-label%3Alisting+repo%3Atokenshore%2Fgrite+repo%3Atokenshore%2Fbrat+repo%3Atokenshore%2Fstkd+repo%3Atokenshore%2Fringlet+repo%3Atokenshore%2Fagentvfs+repo%3Atokenshore%2Fmpl&type=issues).
+- **Zig and Linux isolation.** [zviz](https://github.com/search?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+-label%3Alisting+repo%3Atokenshore%2Fzviz&type=issues).
+- **TypeScript.** [dial-coder](https://github.com/search?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+-label%3Alisting+repo%3Atokenshore%2Fdial-coder&type=issues).
+
+Comment on an issue to claim it. The [contributing guide](https://github.com/tokenshore/.github/blob/main/CONTRIBUTING.md) covers the rest.
+
+### Finished one? Try a second project
+
+A second project is the quickest way to learn how the pieces fit:
+
+- **grite and brat:** brat keeps all its state in grite, so after an issue in one, the other's code will already look familiar.
+- **The same feature in several projects:** brat, ringlet, mpl and dial-coder each have an issue to export OpenTelemetry data ([brat#14](https://github.com/tokenshore/brat/issues/14), [ringlet#13](https://github.com/tokenshore/ringlet/issues/13), [mpl#16](https://github.com/tokenshore/mpl/issues/16), [dial-coder#115](https://github.com/tokenshore/dial-coder/issues/115)). Done one? The others will feel familiar.
+- **[`integration` issues](https://github.com/search?q=org%3Atokenshore+is%3Aissue+is%3Aopen+label%3Aintegration&type=issues)** connect a project to the tools people already use.
+
+Merged work is credited on the wall below, and you can list yourself in **[tokenshore talent](https://github.com/tokenshore/talent)** with your merged pull requests as proof of work. Tips: [Standing out as a tokenshore contributor](https://github.com/tokenshore/.github/blob/main/STANDING-OUT.md).
+
 ## Contributors
 
 <!-- contributors:start -->
